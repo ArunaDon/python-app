@@ -6,7 +6,9 @@ app = Flask(__name__)
 @app.route('/api/v1/details')
 def get_details():
     return jsonify({'time': datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
-                    'hostname': socket.gethostname()})
+                    'hostname': socket.gethostname(),
+                    'message':'You are doing great ,Human'
+                    })
 
 @app.route('/api/v1/health')
 def get_health():
